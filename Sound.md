@@ -22,7 +22,6 @@ pitch를 바꿀 수 있다고 하는데 확인이 필요
 
 - 반복되는 비트의 경우 `playEffect`로 변경 가능하나 BGM과 달리 효과음은
 completion listener가 없어 언제 플레이가 끝났는지 알 수 있는 방법이 마땅찮음
-템포를 바꾸기 위한 간단한 방법은 `SimpleAudioEngine`을 통해서 `playEffect` 호출하는 방법이다.
 
 [sound pitch pan gain?](http://stackoverflow.com/questions/4996103/sound-pitch-pan-gain)
 
