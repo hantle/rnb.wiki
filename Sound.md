@@ -13,7 +13,7 @@ pitch를 바꿀 수 있다고 하는데 확인이 필요
 - BGM을 background로 플레이하지 말고 `playEffect` 로 플레이하면 쉽게 pitch 변경가능함.
 반복적인 비트인 경우 pitch 변경하고 반복되도록 하면 간단히 구현 될듯
 
-- 반복 비트가 아닌 경우는 효과음은 `CDAudioSource`를 사용하는데(Long이 빠졌음.)
+- 위에서 BGM을 `playEffect`로 플레이 할 경우 `CDAudioSource`를 사용하는데(Long이 빠졌음.)
 차이가 있는지 확인이 필요함
 
 ### 게임 중 템포 바꾸기
