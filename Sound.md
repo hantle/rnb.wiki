@@ -25,3 +25,10 @@ completion listener가 없어 언제 플레이가 끝났는지 알 수 있는 �
 
 [sound pitch pan gain?](http://stackoverflow.com/questions/4996103/sound-pitch-pan-gain)
 
+
+***
+
+### bpm to angle per second
+1 beat에 180도 회전이 되어야 하므로 1 beat per seconde에 180을 곱해준다.
+
+> aps = bpm / 60 * 180 = bpm * 3
