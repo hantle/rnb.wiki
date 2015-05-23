@@ -36,7 +36,14 @@ bpm 정보가 필요함.
 
 pan이 최대 2까지 조정되는 것으로 보이는데 두배까지 빨리 재생 가능 할듯...
 
+aubio라는 라이브러리를 사용.
+>./bpm/demo_bpm_extract.py 
+
+실행하기 위해서는 아래 패키지를 설치해야 함.
+> apt-get install python-aubio
+
 ### bpm to angle per second
 1 beat에 180도 회전이 되어야 하므로 1 beat per seconde에 180을 곱해준다.
 
 > aps = bpm / 60 * 180 = bpm * 3
+
